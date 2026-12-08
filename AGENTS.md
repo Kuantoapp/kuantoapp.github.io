@@ -105,6 +105,7 @@ Antes de terminar, un hook `Stop` recuerda las revisiones que faltan sobre el tr
 - Python: `ruff check . && ruff format --check . && pytest -q`. Ejecútalo antes de hacer push. En Claude Code, un hook (`.claude/settings.json`) ya formatea y revisa cada `.py` al editarlo.
 - Lógica nueva no trivial (cálculo de indicadores, joins, parsers) lleva al menos un test pequeño en `tests/`.
 - Sin dependencias nuevas sin justificarlas en el PR. Si añades una, va a `requirements.txt` con versión fijada.
+- **Secretos y datos personales:** la comprobación «Secretos» (`.github/workflows/gitleaks.yml` y `scripts/secretos.pl`) revisa cada commit del PR: claves y tokens, archivos de entorno, claves privadas y DNI/NIE válidos, con los valores tapados. Es copia de Kuantoapp/kuanto (decisión 26): se cambia allí y se copia aquí. Excepciones, con su motivo, en `.gitleaks.toml` (formato `[[allowlists]]`).
 
 ## Cifras con fuente
 
