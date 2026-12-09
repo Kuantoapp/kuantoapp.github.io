@@ -1,7 +1,7 @@
 # Dependencias de ejecución con versión fijada (todas las del plan, para que ninguna issue posterior toque este fichero)
 # shortcut: solo directas fijadas, bloquear transitivas (uv pip compile) si la CI y local divergen
 esda==2.10.0
-geopandas==1.2.0
+geopandas==1.2.1
 jsonschema==4.26.0
 libpysal==4.15.1
 lightgbm==4.7.0
@@ -9,10 +9,10 @@ matplotlib==3.11.2
 mcp==2.3.0
 numpy==2.5.5
 openpyxl==3.1.5
-pydantic==2.14.3
-pandas==3.1.1
+pydantic==2.14.4
+pandas==3.1.2
 pyarrow==26.0.1
-python-calamine==0.9.1
+python-calamine==0.10.0
 r5py==1.1.7
 scipy==1.18.1
 shapely==2.2.0
